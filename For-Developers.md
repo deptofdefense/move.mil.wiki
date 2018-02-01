@@ -13,3 +13,12 @@ The code powering Move.mil is developed in the open using GitHub. The repository
 - Reviewed code is merged into the `master` branch which is then automatically built by Travis CI.
 - Successful builds of the `master` branch are automatically deployed to a staging environment hosted using Amazon's Elastic Beanstalk.
 - For production deploys, code is merged to a separate, protected `production` branch. Code merged and pushed to this branch is automatically built by Travis CI. Successful builds are deployed to a production environment hosted using Amazon's Elastic Beanstalk.
+
+## Developer Tools
+
+The Move.mil team uses the following tools to test and secure the website's codebase:
+
+- Test suite: [Rspec](http://rspec.info) (run with `bin/rspec`)
+- Static code analysis: [RuboCop](http://rubocop.readthedocs.io) (run with `bin/rubocop`)
+- Static vulnerability scanning: [Brakeman](https://brakemanscanner.org) (run with `bin/brakeman`)
+- Dependency vulnerability scanning: [Snyk](https://snyk.io) (see results on [snyk.io](https://snyk.io/test/github/deptofdefense/move.mil))
