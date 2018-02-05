@@ -22,3 +22,7 @@ The Move.mil team uses the following tools to test and secure the website's code
 - Static code analysis: [RuboCop](http://rubocop.readthedocs.io) (run with `bin/rubocop`)
 - Static vulnerability scanning: [Brakeman](https://brakemanscanner.org) (run with `bin/brakeman`)
 - Dependency vulnerability scanning: [Snyk](https://snyk.io) (see results on [snyk.io](https://snyk.io/test/github/deptofdefense/move.mil))
+
+## Additional Developer Documentation
+
+- [NGINX Configuration](https://github.com/deptofdefense/move.mil/wiki/NGINX-Configuration)
