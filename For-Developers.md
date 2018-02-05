@@ -2,6 +2,12 @@
 
 This document describes the Move.mil developer team's approach to efficiently and securely developing, testing, reviewing, and deploying the website's source code. Future development teams should consider this workflow a framework for implementing and improving their own development processes.
 
+**Table of Contents**
+
+- [Developer Workflow](#developer-workflow)
+- [Developer Tools](#developer-tools)
+- [Additional Developer Documentation](#additional-developer-documentation)
+
 ## Developer Workflow
 
 The code powering Move.mil is developed in the open using GitHub. The repository (along with [commit history](https://github.com/deptofdefense/move.mil/commits), [issues](https://github.com/deptofdefense/move.mil/issues), and [pull requests](https://github.com/deptofdefense/move.mil/pulls)) is available at [github.com/deptofdefense/move.mil](https://github.com/deptofdefense/move.mil).
