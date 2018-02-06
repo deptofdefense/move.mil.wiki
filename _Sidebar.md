@@ -1,5 +1,6 @@
 - [Wiki Home](https://github.com/deptofdefense/move.mil/wiki)
 - [Bug Reports](https://github.com/deptofdefense/move.mil/wiki/Bug-Reports)
+- [Design Principles](https://github.com/deptofdefense/move.mil/wiki/Design-Principles)
 
 # For Developers
 
