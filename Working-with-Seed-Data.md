@@ -10,9 +10,9 @@ In staging and production environments, seed data is loaded automatically during
 
 ## Creating New Seed Data
 
-Should new seed data files be necessary before implementation of a proper content management system, add new data files to `lib/data`. Next, create a new Ruby file in `db/seeds` that implements a class namespaced under the `Seeds` module. Lastly, update [`db/seeds.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds.rb) with the necessary Ruby code to import content into the database.
+Should new seed data files be necessary before implementation of a proper content management system, add new data files to `lib/data`. Next, create a new Ruby file in `db/seeds` that implements a class namespaced under the `Seeds` module. This new Ruby file should be named using a `*.seeds.rb` suffix. Lastly, update [`db/seeds.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds.rb) with the necessary Ruby code to import content into the database.
 
-An example seeds class (in this case, [`db/seeds/entitlements.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds/entitlements.rb)) might look like:
+An example seeds class (in this case, [`db/seeds/entitlements.seeds.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds/entitlements.seeds.rb)) might look like:
 
 ```rb
 require 'yaml'
