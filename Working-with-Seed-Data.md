@@ -1,4 +1,4 @@
-At present, we're using seed data in a fashion atypical of most Rails applications. Content on staging and development environments is populated using the seed data files located in [the `db/seeds` folder](https://github.com/deptofdefense/move.mil/tree/master/db/seeds). Seed data is _supposed_ to be throwaway data used to bootstrap an application in development. Lacking a proper content management system (CMS), we opted to use seed data files to populate the database-managed portions of the application.
+At present, we're using seed data in a fashion atypical of most Rails applications. Content on staging and development environments is populated using the seed data files located in [the `lib/data` folder](https://github.com/deptofdefense/move.mil/tree/master/lib/data). Seed data is _supposed_ to be throwaway data used to bootstrap an application in development. Lacking a proper content management system (CMS), we opted to use seed data files to populate the database-managed portions of the application.
 
 Seed data files may be in CSV, JSON, or YML formats.
 
@@ -10,4 +10,24 @@ In staging and production environments, seed data is loaded automatically during
 
 ## Creating New Seed Data
 
-Should new seed data files be necessary before implementation of a proper content management system, add new files to `db/seeds` and update [`db/seeds.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds.rb) with the necessary Ruby code to import content into the database.
+Should new seed data files be necessary before implementation of a proper content management system, add new data files to `lib/data`. Next, create a new Ruby file in `db/seeds` that implements a class namespaced under the `Seeds` module. Lastly, update [`db/seeds.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds.rb) with the necessary Ruby code to import content into the database.
+
+An example seeds class (in this case, [`db/seeds/entitlements.rb`](https://github.com/deptofdefense/move.mil/blob/master/db/seeds/entitlements.rb)) might look like:
+
+```rb
+require 'yaml'
+
+module Seeds
+  class Entitlements
+    def seed!
+      Entitlement.create!(entitlements)
+    end
+
+    private
+
+    def entitlements
+      YAML.load_file(Rails.root.join('lib', 'data', 'entitlements.yml'))
+    end
+  end
+end
+```
